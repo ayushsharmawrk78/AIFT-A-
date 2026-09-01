@@ -15,10 +15,16 @@ public class Keywords {
 		
 		t1.start();
 	
+		
+	
+
 		t2.start();
 		
-		t1.join();
+		
+		t1.join(); 
 		t2.join();
+	
+
 		
 		System.out.println(Obj.count);
 		
@@ -32,7 +38,7 @@ class Obj {
 	static int count =0;
 	
 	
-	public synchronized static void incrementer () {
+	public static void incrementer () {
 		for (int i = 0; i < 10000; i++) {
 			count++;
 		}
