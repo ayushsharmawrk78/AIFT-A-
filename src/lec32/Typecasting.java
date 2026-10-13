@@ -66,10 +66,12 @@ public class Typecasting {
 //		
 //		float f = 2.0f;
 //		double m = 3.0;
+		// i= (byte)(i+1)
 		
-		for (byte i = 0; i < 128; i++) {
-			System.out.println(i);
-		}
+		
+//		for (byte i = 0; i < 128; i++) {
+//			System.out.println(i);
+//		}
 
 
 
